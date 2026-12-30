@@ -2,6 +2,13 @@ name: Extract LiteBrowser ZIP
 
 on:
   workflow_dispatch:
+  push:
+    branches:
+      - main
+    paths:
+      - "LiteBrowser.zip"
+      - "tools/extract_zip.py"
+      - ".github/workflows/extract-litebrowser.yml"
 
 permissions:
   contents: write
